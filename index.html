@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multi API Data Display</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+#fetchBtn{
+    display:block;
+    margin:20px auto;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#fetchBtn:hover{
+    background:#0056b3;
+}
+
+.section{
+    margin-top:30px;
+}
+
+.section h2{
+    margin-bottom:10px;
+    color:#222;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    margin-bottom:20px;
+}
+
+th{
+    background:#333;
+    color:white;
+    padding:12px;
+    border:1px solid #ddd;
+}
+
+td{
+    padding:10px;
+    border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f8f8f8;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Multi API Data Display</h1>
+
+<button id="fetchBtn">
+    Fetch Data
+</button>
+
+<div id="output"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
